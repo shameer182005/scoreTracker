@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="counter.css">
+    <link href="https://fonts.cdnfonts.com/css/digital-numbers" rel="stylesheet">
+                
+</head>
+<body>
+    <div class="container">
+        <div class="home">
+            <h1>HOME</h1>
+            <div class="score" id="home-score">0</div>
+            <button class="score-btn" onclick="addPoints('home',1)">+1</button>
+            <button class="score-btn" onclick="addPoints('home',2)">+2</button>
+            <button class="score-btn" onclick="addPoints('home',3)">+3</button>
+        </div>
+        <div class="away">
+            <h1>AWAY</h1>
+            <div class="score" id="away-score">0</div>
+            <button class="score-btn" onclick="addPoints('away',1)">+1</button>
+            <button class="score-btn" onclick="addPoints('away',2)">+2</button>
+            <button class="score-btn" onclick="addPoints('away',3)">+3</button>
+        </div>
+    </div>
+
+    <script src="counter.js"></script>
+</body>
+</html>
